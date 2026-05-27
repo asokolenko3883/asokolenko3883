@@ -1,7 +1,7 @@
 # Anastasia Sokolenko
 
-Physicist turned R&D engineer working on complex systems and real-world data.
+Physicist turned R&D engineer interested in sensing, autonomous systems, robotics, and real-world data.
 
-My background is in computational modeling, large-scale data analysis, and applied technical problem-solving under uncertainty. I am especially interested in robotics, sensing, autonomous systems, and real-world data.
+Background in computational modeling, large-scale data analysis, signal processing, and applied technical problem-solving under uncertainty.
 
-This GitHub is a place for small public demos, technical notes, and non-proprietary examples of my work.
+This GitHub contains small public demos, technical notes, and non-proprietary engineering projects.
