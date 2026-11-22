@@ -1,4 +1,4 @@
-# Anastasia Sokolenko
+# Anastasia Krnjaic
 
 Physicist turned R&D engineer interested in sensing, autonomous systems, robotics, and real-world data.
 
